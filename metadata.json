@@ -1,0 +1,6 @@
+{
+  "name": "Αναπτύγματα Στερεών",
+  "description": "Διαδραστική εκπαιδευτική εφαρμογή WebXR για μαθητές δημοτικού για την εξερεύνηση αναπτυγμάτων 3D στερεών.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
